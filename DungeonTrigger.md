@@ -1,4 +1,3 @@
-# DungeonTrigger
 The trigger that used in this project. Allow user to do some actions when a condition is met.
 
 Attributes:<br />
