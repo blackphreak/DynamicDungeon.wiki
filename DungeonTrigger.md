@@ -10,6 +10,6 @@ Attributes:<br />
 ## Trigger List:<br />
 |TriggerType|Description|
 |-----------|-----------|
-|LocationTrigger|fires when a player walked through the location (or area)|
-|InteractTrigger|fires when a player interact with the target block (including button, sign, etc.)|
-|MobKillTrigger|fires when a player killed a target MythicMob|
+|LocationTrigger|triggers when a player walked through the location (or within an area)|
+|InteractTrigger|triggers when a player interact with the target block (including button, sign, etc.)|
+|MobKillTrigger|triggers when a player killed a target MythicMob|
