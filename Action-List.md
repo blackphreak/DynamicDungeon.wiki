@@ -6,6 +6,14 @@ Trigger another Trigger (Object).<br /><br />
 **Arguments:**<br />
 > [String] Target Trigger Name
 
+# Message<br />
+Send message to nearby player(s).<br />
+-> Note: if radius is -1, all players who playing this dungeon will receive.<br /><br />
+**Arguments:**<br />
+> [Location] location<br />
+[Double] radius<br />
+[String] Message
+
 # Schematic<br />
 Allow user to import a schematic.<br />
 Provided "transform" option. [On Next Update]<br /><br />
