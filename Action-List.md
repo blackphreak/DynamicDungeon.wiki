@@ -23,7 +23,7 @@ Damage the target(s) with damage.<br />
 @p = all nearby Player(s)<br />
 @e = all nearby LivingEntity(-ies) [player included]<br />
 @m = all nearby MythicMobs<br />
--> Notes: if radius is -1, means damage all entities inside the dungeon.<br /><br />
+-> Note: if radius is -1, means damage all entities inside the dungeon.<br /><br />
 **Arguments:**<br />
 > [Double] damage<br />
 [String] target(s) --> options: [@p | @e | @m]<br />
