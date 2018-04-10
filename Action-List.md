@@ -4,7 +4,7 @@ All action can be repeated & use in the trigger (Object).<br />
 # Trigger<br />
 Trigger another Trigger (Object).<br /><br />
 **Arguments:**<br />
-> [String] Trigger Name
+> [String] Target Trigger Name
 
 # Schematic<br />
 Allow user to import a schematic.<br />
@@ -20,13 +20,14 @@ Teleport to a specified location.<br /><br />
 
 # Damage<br />
 Damage the target(s) with damage.<br />
-@p = a single player<br />
-@a = all nearby player(s)<br />
-@e = all nearby entity(-ies) [player included]<br />
-<br />**Arguments:**<br />
+@p = all nearby Player(s)<br />
+@e = all nearby LivingEntity(-ies) [player included]<br />
+@m = all nearby MythicMobs<br />
+-> Notes: if radius is -1, means damage all entities inside the dungeon.<br /><br />
+**Arguments:**<br />
 > [Double] damage<br />
-[String] target(s) --> options: [@p | @a | @e]<br />
-[Integer] range (how far will consider as nearby)
+[String] target(s) --> options: [@p | @e | @m]<br />
+[Double] radius (how close will consider as nearby)
 
 # Potion<br />
 Add potion effect to target(s)<br />
@@ -53,9 +54,9 @@ Remove a mob spawner according to the name<br />
 # CheckPoint<br />
 Update the Check Point for the playing DungeonSession<br />
 <br />**Arguments:**<br />
-> [Location] the location you standing at
+> [Location] location (which will be the CheckPoint)
 
 # CancelTrigger<br />
-Allows you to unregister a trigger (DungeonTrigger)<br />
+Allows you to unregister / cancel a (working) trigger (DungeonTrigger)<br />
 <br />**Arguments:**<br />
 > [String] name of the target trigger
