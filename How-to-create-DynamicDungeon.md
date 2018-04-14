@@ -3,7 +3,7 @@
 ## Design Map
 <p>The diagram blow shows what I want to make in a dungeon and will be shown in demonstration video.
 
-<a href="https://i.imgur.com/gNV1VGJ.png">![Design Map](https://i.imgur.com/gNV1VGJ.png)</a>
+<a href="https://i.imgur.com/gNV1VGJ.png" target="_blank">![Design Map](https://i.imgur.com/gNV1VGJ.png)</a>
 </p>
 <br/>
 
